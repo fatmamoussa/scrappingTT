@@ -1,35 +1,97 @@
-# Cache HTML
-cache_html/
-*.html
-
-# Logs
-*.log
-scraping.log
-
+# =========================
 # Python
+# =========================
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
+*.py[cod]
+*$py.class
 *.so
-.venv/
+.Python
 venv/
+.env/
+.venv/
+ENV/
 env/
 
-# IDE
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+scraping.log
+scraping_v2.log
+
+# =========================
+# VSCode / IDE
+# =========================
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
+# =========================
+# Dataset / Output files
+# =========================
+output/
+cache_html/
+
+# JSON temporaires / datasets générés
+*_FINAL*.json
+*_validated.json
+*_optimized.json
+test_*.json
+train_*.json
+val_*.json
+
+# Si tu veux garder certains JSON importants,
+# commente les lignes ci-dessus et ajoute seulement :
+# cleaned_dataset_optimized/
+# dataset_FINAL_1000.json
+
+# =========================
+# OS files
+# =========================
 .DS_Store
 Thumbs.db
 
-# Outputs (garder les exemples mais pas les fichiers réels)
-output/dataset.json
-output/dataset.jsonl
-output/stats.json
-!output/sample_*.json
-!output/sample_*.jsonl
+# =========================
+# Secrets / Config
+# =========================
+.env
+*.env
+secrets.json
+
+# =========================
+# Python tooling
+# =========================
+.pytest_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Build / packaging
+# =========================
+build/
+dist/
+*.egg-info/
+# Datasets
+cleaned_dataset_optimized/
+*.jsonl
+
+# Logs
+*.log
+
+# Cache/output
+cache_html/
+output/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
