@@ -1,0 +1,81 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.env/
+.venv/
+ENV/
+env/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+scraping.log
+scraping_v2.log
+
+# =========================
+# VSCode / IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Dataset / Output files
+# =========================
+output/
+cache_html/
+
+# JSON temporaires / datasets générés
+*_FINAL*.json
+*_validated.json
+*_optimized.json
+test_*.json
+train_*.json
+val_*.json
+
+# Si tu veux garder certains JSON importants,
+# commente les lignes ci-dessus et ajoute seulement :
+# cleaned_dataset_optimized/
+# dataset_FINAL_1000.json
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Secrets / Config
+# =========================
+.env
+*.env
+secrets.json
+
+# =========================
+# Python tooling
+# =========================
+.pytest_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Build / packaging
+# =========================
+build/
+dist/
+*.egg-info/

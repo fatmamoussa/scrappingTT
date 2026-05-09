@@ -1,0 +1,35 @@
+# Cache HTML
+cache_html/
+*.html
+
+# Logs
+*.log
+scraping.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs (garder les exemples mais pas les fichiers réels)
+output/dataset.json
+output/dataset.jsonl
+output/stats.json
+!output/sample_*.json
+!output/sample_*.jsonl
